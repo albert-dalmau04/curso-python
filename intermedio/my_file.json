@@ -1,0 +1,11 @@
+{
+  "name": "Albert",
+  "surname": "Dalmau",
+  "age": 21,
+  "languages": [
+    "Python",
+    "Java",
+    "SQL"
+  ],
+  "webiste": "https://albertdalmau.tech"
+}

@@ -1,0 +1,6 @@
+Mi nombre es Albert
+Mi apellido es Dalmau
+tengo 21 años
+y mi lenguaje preferido es Python
+Aunque tambien me gusta Java
+Y php
